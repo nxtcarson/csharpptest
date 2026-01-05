@@ -1,0 +1,10 @@
+What is the base class for all .NET types?|System.Object|System.Base|System.Root|System.Class
+Which keyword is used to inherit a class?|:|extends|inherits|implements
+What data type stores a simple True/False value?|bool|boolean|bit|logic
+Which symbol starts a single-line comment in C#?|//|#|<!--|/*
+What is the correct way to declare a list of integers?|List<int> nums = new List<int>();|List nums = new List<int>();|int[] nums = new List();|ArrayList nums = new ArrayList();
+Which method is used to convert a String to an Integer?|int.Parse()|Integer.valueOf()|str.ToInt()|Convert.Integer()
+What is the entry point method of a C# console application?|Main|Start|Run|Init
+Which control is best for selecting exactly one option from a group?|RadioButton|CheckBox|ComboBox|ListBox
+What keyword ensures a block of code runs regardless of exceptions?|finally|always|ensure|catch
+Which file extension represents a C# source code file?|.cs|.csharp|.cpp|.net

@@ -1,0 +1,14 @@
+C:\Users\Seniors\Desktop\school projects\csharpptest\bin\Debug\net6.0-windows\csharpptest.exe
+C:\Users\Seniors\Desktop\school projects\csharpptest\bin\Debug\net6.0-windows\csharpptest.deps.json
+C:\Users\Seniors\Desktop\school projects\csharpptest\bin\Debug\net6.0-windows\csharpptest.runtimeconfig.json
+C:\Users\Seniors\Desktop\school projects\csharpptest\bin\Debug\net6.0-windows\csharpptest.dll
+C:\Users\Seniors\Desktop\school projects\csharpptest\bin\Debug\net6.0-windows\csharpptest.pdb
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.AssemblyInfoInputs.cache
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.AssemblyInfo.cs
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.csproj.CoreCompileInputs.cache
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.dll
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\refint\csharpptest.dll
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.pdb
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\csharpptest.genruntimeconfig.cache
+C:\Users\Seniors\Desktop\school projects\csharpptest\obj\Debug\net6.0-windows\ref\csharpptest.dll
